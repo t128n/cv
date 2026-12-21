@@ -1,0 +1,13 @@
+[tools]
+typst = "0.15.1"
+
+[tasks.build]
+description = "Render all CV PDFs into dist/"
+run = [
+  "typst compile --font-path fonts --ignore-system-fonts --input lang=en cv.typ dist/Torben-Haack.pdf",
+  "typst compile --font-path fonts --ignore-system-fonts --input lang=de cv.typ dist/Torben-Haack-de.pdf",
+]
+
+[tasks.watch]
+description = "Live-rebuild one language (CV_LANG=de mise run watch)"
+run = "typst watch --font-path fonts --ignore-system-fonts --input lang=${CV_LANG:-en} cv.typ dist/preview.pdf"

@@ -1,89 +1,129 @@
-cv:
-  name: "Torben Haack"
-  location: "Berlin, DE"
-  email: "torben.haack@ipv4.8shield.net"
-  website: "https://t128n.dev"
-  custom_connections:
-    - placeholder: "github.com/t128n"
-      url: "https://github.com/t128n"
-      fontawesome_icon: "user"
-  sections:
-    i18n.sections.summary:
-      - "i18n.summary"
-    i18n.sections.education:
-      - institution: "Berliner Hochschule für Technik (BHT)"
-        area: "i18n.education.bht.area"
-        degree: "i18n.education.bht.degree"
-        start_date: "2025-10"
-        end_date: "2031-01"
-        highlights: []
-      - institution: "Oberstufenzentrum für Informations- und Medizintechnik Berlin-Neukölln"
-        area: "i18n.education.oszimt.area"
-        degree: "i18n.education.oszimt.degree"
-        start_date: "2022-09"
-        end_date: "2024-12"
-        highlights: []
-    i18n.sections.experience:
-      - company: "Mercedes-Benz AG"
-        position: "i18n.experience.current.position"
-        start_date: "2026-01"
-        end_date: present
-        highlights:
-          - "i18n.experience.current.highlight_1"
-          - "i18n.experience.current.highlight_2"
-          - "i18n.experience.current.highlight_3"
-          - "i18n.experience.current.highlight_4"
-      - company: "Mercedes-Benz AG"
-        position: "i18n.experience.software_engineer.position"
-        start_date: "2025-01"
-        end_date: "2026-01"
-        highlights:
-          - "i18n.experience.software_engineer.highlight_1"
-          - "i18n.experience.software_engineer.highlight_2"
-          - "i18n.experience.software_engineer.highlight_3"
-      - company: "Mercedes-Benz AG"
-        position: "i18n.experience.apprenticeship.position"
-        start_date: "2022-09"
-        end_date: "2025-01"
-        highlights:
-          - "i18n.experience.apprenticeship.highlight_1"
-          - "i18n.experience.apprenticeship.highlight_2"
-          - "i18n.experience.apprenticeship.highlight_3"
-          - "i18n.experience.apprenticeship.highlight_4"
-    i18n.sections.projects:
-      - name: "fidup-wiki"
-        date: "2025-11"
-        highlights:
-          - "i18n.projects.fidup_wiki.description"
-      - name: "Packy"
-        highlights:
-          - "i18n.projects.packy.description"
-    i18n.sections.additional_experience_and_awards:
-      - label: "i18n.awards.top_graduate.label"
-        details: "IHK Berlin"
-    i18n.sections.technologies:
-      - label: "DevOps"
-        details: "CI/CD (GitHub Actions), Docker, Podman, IaC, Linux, Git"
-      - label: "i18n.technologies.data_engineering"
-        details: "Python, PySpark, SQL, Databricks, MQTT, IIoT"
-      - label: "i18n.technologies.software_engineering"
-        details: "TypeScript, Node.js, React, Vue.js, Vite, Vitest, CSS"
-      - label: "i18n.technologies.business"
-        details: "Product Management, Project Management, Community Management"
-    i18n.sections.certificates:
-      - label: "GitHub Foundations"
-        details: "GitHub · 2024-12"
-    i18n.sections.languages:
-      - label: "i18n.languages.english.label"
-        details: "i18n.languages.english.details"
-      - label: "i18n.languages.german.label"
-        details: "i18n.languages.german.details"
+# CV content. Translatable fields are maps keyed by language code (en, de).
+# Plain strings are used as-is in every language.
+# Dates: "YYYY-MM" (rendered as-is); `end: present` for ongoing entries.
 
-design:
-  theme: harvard
+name: Torben Haack
+location: Berlin, DE
+email: torben.haack@ipv4.8shield.net
+links:
+  - label: t128n.dev
+    url: https://t128n.dev
+  - label: github.com/t128n
+    url: https://github.com/t128n
 
-locale:
-  language: english
+summary:
+  en: Technical Product Owner and Software Engineer connecting shop-floor OT to the cloud in automotive manufacturing. Combines product ownership (roadmap, stakeholders, engineering standards) with hands-on engineering of gateway services, IIoT data products, and developer tooling. Drives agentic engineering adoption internally and builds MCP tooling in open source. Part-time Business Informatics student at BHT Berlin.
+  de: Technical Product Owner und Software Engineer, der in der Automobilproduktion Shopfloor-OT mit der Cloud verbindet. Vereint Produktverantwortung (Roadmap, Stakeholder, Standards) mit eigener Entwicklung von Gateway-Services, IIoT-Datenprodukten und Developer Tooling. Treibt intern Agentic Engineering voran und entwickelt MCP-Tooling als Open Source. Berufsbegleitendes Wirtschaftsinformatik-Studium an der BHT Berlin.
 
-settings:
-  current_date: today
+education:
+  - institution: Berliner Hochschule für Technik (BHT)
+    degree: { en: BS, de: B.Sc. }
+    area:
+      en: Business Informatics (part-time)
+      de: Wirtschaftsinformatik (berufsbegleitend)
+    start: "2025-10"
+    end: "2031-01"
+  - institution: Oberstufenzentrum für Informations- und Medizintechnik Berlin-Neukölln
+    degree: { en: Voc. Qual., de: Berufsabschluss }
+    area:
+      en: Computer Science / Data and Process Analysis
+      de: Fachinformatik für Daten- und Prozessanalyse
+    start: "2022-09"
+    end: "2024-12"
+    highlights:
+      - en: Top graduate in Berlin 2025 (IHK Berlin); final grade 1.4 (1.0 = best).
+        de: Landesbester Absolvent 2025 (IHK Berlin); Abschlussnote 1,4.
+
+experience:
+  - company: Mercedes-Benz AG
+    position: Technical Product Owner & Software Engineer
+    start: "2026-01"
+    end: present
+    highlights:
+      - en: Own roadmap, backlog, and stakeholder alignment for an OT Cloud Gateway connecting 1,000+ machines per plant across 6+ plants to the cloud.
+        de: Verantwortung für Roadmap, Backlog und Stakeholder eines OT Cloud Gateways, das 1.000+ Maschinen je Werk in 6+ Werken an die Cloud anbindet.
+      - en: Build the gateway's core services in a two-person pod, streaming raw byte data from Siemens S7 PLCs to MQTT.
+        de: Entwicklung der Gateway-Kernservices im Zwei-Personen-Team zur Übertragung von Rohdaten aus Siemens-S7-SPSen nach MQTT.
+      - en: Lead an international IIoT community of 30+ engineers across EMEA, APAC, and the Americas; set shared engineering standards and run workshops on software and agentic engineering (20+ attendees each).
+        de: Leitung einer internationalen IIoT-Community (30+ Engineers aus EMEA, APAC, Amerika); gemeinsame Engineering-Standards und Workshops zu Software- und Agentic Engineering (je 20+ Teilnehmende).
+      - en: Subject-matter trainer for apprentices in IIoT, data, and software engineering.
+        de: Fachausbilder für Auszubildende in IIoT, Data und Software Engineering.
+  - company: Mercedes-Benz AG
+    position: Software Engineer
+    start: "2025-01"
+    end: "2026-01"
+    highlights:
+      - en: Built IIoT data products on Databricks (PySpark) and MQTT, consumed by 1,000+ internal users.
+        de: Entwicklung von IIoT-Datenprodukten mit Databricks (PySpark) und MQTT für 1.000+ interne Nutzende.
+      - en: Automated compliance testing of the Windows OT base image (thousands of shop-floor machines), cutting each validation run from 2 hours to 20 minutes.
+        de: Automatisierte Compliance-Tests des Windows-OT-Basisimages (Tausende Shopfloor-Maschinen); Prüflauf von 2 Stunden auf 20 Minuten verkürzt.
+      - en: Built Nuxt apps for Jira KPI reporting and purchase-order management, used by 50+ product owners and purchasing delegates.
+        de: Entwicklung von Nuxt-Anwendungen für KPI-Reporting aus Jira und Bestellanforderungen, genutzt von über 50 Product Ownern und Bestellberechtigten.
+      - en: Introduced software engineering conventions to projects previously run by OT staff; administered internal version control.
+        de: Einführung von Software-Engineering-Konventionen in zuvor von OT-Personal geführte Projekte; Administration der internen Versionskontrolle.
+  - company: Mercedes-Benz AG
+    position:
+      en: IT Specialist Apprentice, Data and Process Analysis
+      de: Auszubildender Fachinformatiker für Daten- und Prozessanalyse
+    start: "2022-09"
+    end: "2025-01"
+    highlights:
+      - en: Automated gross working-time calculations for departments; built Plotly Dash dashboards for vehicle quality analytics.
+        de: Automatisierte Berechnung von Bruttoarbeitszeiten für Fachbereiche; Plotly-Dash-Dashboards für Fahrzeugqualitätsanalysen.
+      - en: Co-trained incoming apprentices; delivered webinars on GitHub and development standards.
+        de: Mitbetreuung neuer Auszubildender; Webinare zu GitHub und Entwicklungsstandards.
+      - en: Completed the apprenticeship 6 months ahead of schedule.
+        de: Abschluss der Ausbildung 6 Monate vor der regulären Ausbildungsdauer.
+
+projects:
+  - name: packy
+    url: https://packy.js.org
+    stack: React, TypeScript, WebContainers
+    highlights:
+      - en: Turns any npm package into a single self-contained tarball with its full dependency tree, entirely in the browser. Built for installing packages in air-gapped environments without registry access.
+        de: Bündelt ein npm-Paket samt Dependency Tree komplett im Browser in ein eigenständiges Tarball, für Installationen in air-gapped Umgebungen.
+  - name: msoutlook-mcp
+    url: https://github.com/t128n/msoutlook-mcp
+    stack: Go, MCP, Microsoft Graph
+    highlights:
+      - en: MCP server and CLI that gives AI agents safe access to Outlook mail, calendar, and contacts, with no Azure app registration or admin consent. Drafts by default; destructive actions require explicit confirmation.
+        de: MCP-Server und CLI für sicheren KI-Agenten-Zugriff auf Outlook-Mail, -Kalender und -Kontakte, ohne Azure-App-Registrierung oder Admin-Consent. Destruktive Aktionen erfordern explizite Bestätigung.
+
+open_source:
+  - label: npmx.dev
+    url: https://github.com/npmx-dev/npmx.dev
+    details:
+      en: 6 merged PRs, including package comparison metrics, a likes badge, and German i18n fixes
+      de: 6 gemergte PRs, u. a. Paket-Vergleichsmetriken, Likes-Badge, deutsche i18n
+  - label: msteams-mcp
+    url: https://github.com/m0nkmaster/msteams-mcp
+    details:
+      en: MCP event notifications and cursor-based polling for new Teams messages
+      de: MCP-Events und Cursor-Polling für neue Teams-Nachrichten
+
+skills:
+  - label: Data Engineering
+    details: Python, PySpark, SQL, Databricks, MQTT, Plotly Dash
+  - label: Software Engineering
+    details: TypeScript, Go, Node.js, Vue.js / Nuxt, React
+  - label: DevOps
+    details: Git, GitHub Actions, Docker, Linux
+  - label: Agentic Engineering
+    details:
+      en: MCP servers, AI coding agents
+      de: MCP-Server, KI-Coding-Agents
+  - label: Product
+    details:
+      en: Product Ownership, Stakeholder Management, Community Management
+      de: Product Ownership, Stakeholder-Management, Community Management
+
+certificates:
+  - label: GitHub Foundations
+    issuer: GitHub
+    date: "2024-12"
+
+languages:
+  - label: { en: English, de: Englisch }
+    details: { en: full professional, de: verhandlungssicher }
+  - label: { en: German, de: Deutsch }
+    details: { en: native or bilingual, de: Muttersprache }
