@@ -1,11 +1,10 @@
 repository:
   name: cv
-  description: Torben Haack's Curriculum Vitae rendered with RenderCV.
+  description: Torben Haack's Curriculum Vitae built with Typst.
   topics:
     - resume
     - cv
-    - rendercv
-    - python
+    - typst
   has_issues: false
   has_projects: false
   has_wiki: false
